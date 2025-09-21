@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #66ccff, #ff77cc);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 25px 10px;
+  background: rgba(255,255,255,0.2);
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+nav {
+  margin: 10px 0;
+}
+
+nav a {
+  margin: 0 10px;
+  padding: 6px 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+  background: rgba(255,255,255,0.3);
+}
+
+.wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 20px auto;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.sidebar {
+  width: 30%;
+  padding: 20px;
+  background: rgba(255,255,255,0.2);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.sidebar ul {
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 8px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+.content {
+  width: 60%;
+  color: white;
+  text-align: center;
+}
+
+footer {
+  background: rgba(255,255,255,0.25);
+  text-align: center;
+  padding: 12px 0;
+}

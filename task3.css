@@ -1,0 +1,157 @@
+/* === Base === */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #66ccff, #ff77cc);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+}
+
+/* Header & Navigation */
+header {
+  text-align: center;
+  padding: 25px 10px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+}
+
+header h1 {
+  color: white;
+  margin-bottom: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar a {
+  margin: 0 12px;
+  padding: 6px 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Table Section */
+.table-section {
+  width: 85%;
+  max-width: 900px;
+  margin: 30px auto 20px;
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+
+.table-section h2 {
+  text-align: center;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #ff77cc;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.highlight-row {
+  background: #ffe6f2;
+}
+
+/* Form Section */
+.form-section {
+  max-width: 500px;
+  margin: 30px auto 20px;
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+  text-align: center;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #66ccff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #44aadd;
+}
+
+/* Button for Wireframe Page */
+.btn {
+  display: inline-block;
+  margin: 20px auto;
+  padding: 12px 25px;
+  background: #66ccff;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s;
+  text-align: center;
+}
+
+.btn:hover {
+  background: #44aadd;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  background: rgba(255,255,255,0.25);
+  text-align: center;
+  padding: 12px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
